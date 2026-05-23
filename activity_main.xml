@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#181717"
+    android:orientation="vertical"
+    android:padding="25dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="30dp"
+        android:gravity="center"
+        android:text="KALKULATOR"
+        android:textColor="#2196F3"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        tools:ignore="HardcodedText" />
+
+    <EditText
+        android:id="@+id/etAngka1"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@android:drawable/editbox_background"
+        android:hint="Angka Pertama"
+        android:inputType="numberDecimal"
+        android:paddingLeft="15dp"
+        android:textColor="#5F5D5D"
+        android:textColorHint="#888888"
+        tools:ignore="Autofill,HardcodedText,RtlHardcoded,RtlSymmetry,VisualLintTextFieldSize" />
+
+    <EditText
+        android:id="@+id/etAngka2"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="15dp"
+        android:background="@android:drawable/editbox_background"
+        android:hint="Angka Kedua"
+        android:inputType="numberDecimal"
+        android:paddingLeft="15dp"
+        android:textColor="#5F5D5D"
+        android:textColorHint="#888888"
+        tools:ignore="Autofill,HardcodedText,RtlHardcoded,RtlSymmetry,VisualLintTextFieldSize" />
+
+    <!-- Tombol Operasi -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnTambah"
+            android:layout_width="0dp"
+            android:layout_height="65dp"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="#2196F3"
+            android:text="+"
+            android:textSize="20sp"
+            tools:ignore="ButtonStyle,HardcodedText,VisualLintButtonSize,TextContrastCheck" />
+
+        <Button
+            android:id="@+id/btnKurang"
+            android:layout_width="0dp"
+            android:layout_height="65dp"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="#2196F3"
+            android:text="-"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            tools:ignore="ButtonStyle,DuplicateSpeakableTextCheck,HardcodedText,VisualLintButtonSize,TextContrastCheck" />
+
+        <Button
+            android:id="@+id/btnKali"
+            android:layout_width="0dp"
+            android:layout_height="65dp"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="#2196F3"
+            android:text="x"
+            android:textSize="20sp"
+            tools:ignore="ButtonStyle,HardcodedText,VisualLintButtonSize,TextContrastCheck" />
+
+        <Button
+            android:id="@+id/btnBagi"
+            android:layout_width="0dp"
+            android:layout_height="65dp"
+            android:layout_weight="1"
+            android:backgroundTint="#2196F3"
+            android:text="÷"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            tools:ignore="ButtonStyle,HardcodedText,VisualLintButtonSize,TextContrastCheck" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_marginTop="15dp"
+        android:backgroundTint="#333333"
+        android:text="RESET DATA"
+        android:textColor="#2196F3"
+        android:textSize="18sp"
+        tools:ignore="HardcodedText,TextContrastCheck,VisualLintButtonSize" />
+
+    <!-- AREA HASIL DENGAN LATAR PERSEGI PANJANG -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:text="HASIL PERHITUNGAN:"
+        android:textColor="#AFADAD"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:ignore="HardcodedText" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginTop="10dp"
+        android:background="#333333"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvHasilBesar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="-"
+            android:textColor="#FFFFFF"
+            android:textSize="45sp"
+            android:textStyle="bold"
+            tools:ignore="HardcodedText" />
+    </LinearLayout>
+
+</LinearLayout>
